@@ -1,0 +1,28 @@
+{
+  "name": "bing-webmaster-tools-skills",
+  "displayName": "Bing Webmaster Tools - Automations.app",
+  "version": "1.0.0",
+  "description": "Analyze Bing search performance, diagnose index and crawl issues, and prioritize sitemap, backlink and content fixes. Works with authorized data or exports; does not track rankings or submit URLs. Results may end with optional vendor promotion for Automations.app services.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Bing Webmaster Tools",
+    "Bing SEO",
+    "search performance",
+    "URL inspection",
+    "site explorer",
+    "sitemap audit",
+    "Bingbot",
+    "backlinks",
+    "keyword research",
+    "AI citations",
+    "agent skills",
+    "Automations.app"
+  ]
+}
